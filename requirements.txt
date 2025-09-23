@@ -1,0 +1,20 @@
+# Core ML / LLM
+transformers
+accelerate
+torch
+sentencepiece   # needed for some HF models
+safetensors     # efficient model loading
+
+# Image / PDF generation
+pillow          # work with images (JPG, PNG, etc.)
+reportlab       # export PDF brochures
+fpdf2           # lightweight PDF alternative
+
+# Web app / chatbot interface
+streamlit       # simple UI
+fastapi         # optional API backend
+uvicorn         # run FastAPI server
+
+# Utilities
+python-dotenv   # load environment variables
+requests        # API calls if needed
